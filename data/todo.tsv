@@ -1,0 +1,343 @@
+# key	英文原文(|0A 表示换行)	中文译文
+msg.checkpoint.devCptStreamToDev.failure	Failed to stream device checkpoint data to device.	
+msg.checkpoint.devStream.failure	Failed to stream device checkpoint data to device restore buffer.	
+msg.checkpoint.migration.maxSwitchoverTimeExceeded	The migration has exceeded the maximum switchover time of %d second(s). ESX has preemptively failed the migration to allow the VM to continue running on the source.  To avoid this failure, either increase the maximum allowable switchover time or wait until the VM is performing a less intensive workload.|0A	
+msg.checkpoint.migration.waitForDataDest	Migrating from <%s>, %ld...	
+msg.configCheckFilePath.realpathFailed	Cannot resolve file path %s: %s|0A	
+msg.configdb.expandFailed	Cannot expand |22%s|22.|0A	
+msg.disk.runOutOfFileDescriptors	The host is currently configured to allow only %lu file descriptors to be open simultaneously. Contact your system administrator to increase this limit. You cannot power on this virtual machine until this limit is increased.|0A	
+msg.gai.error.addrfamily	Address family is not supported for hostname.	
+msg.gai.error.nodata	No address is associated with the hostname.	
+msg.gai.error.unknown	Unknown error.	
+msg.hostPosix.affinityFailed	Failed to assign this instance of %s to the desired processors (%s). Inherited set of processors will be used instead.|0A	
+msg.hostPosix.numCPUsFailed	Unable to determine the number of host processors.|0A	
+msg.hostPosix.openFileLimit	Only %u open files are allowed.  Please raise the open file limit to at least %u, using the command |22limit descriptors ...|22 or |22ulimit -n ...|22.|0A	
+msg.hostPosix.powerOnFailed	Failed to retrieve host settings.|0A	
+msg.hostPosix.tempfull	Temporary files for this virtual machine are stored in directory |22%s|22, which is on an almost full filesystem. Please free some disk space and then retry.|0ASelect %s to continue or %s to terminate the session.|0A	
+msg.hostPosix.tempstatfail	Unable to get information about this virtual machine's temporary directory. If directory |22%s|22 resides on a remote filesystem, please check to make sure that the network connection to that filesystem is operational.|0AWould you like to continue?|0ASelect %s to continue, %s to terminate the session.|0A	
+msg.hostPosix.userdir	%s needs to store user preferences and other information in the directory |22%s|22. Do you want to continue although %s was unable to create that directory?|0A	
+msg.hostlinux.MHzEstimate	Could not get estimate of CPU speed|0A	
+msg.hostlinux.oldKernel	You are running Linux kernel version %d.%d.%d, which is not a supported host operating system.|0AThis product is only supported on Linux kernel versions at least %d.%d.%d.	
+msg.hostlinux.rtcopen4	The host high-resolution timer device (/dev/rtc) cannot be opened (%s).  It appears that some other application is using the device.  Without this device, the guest operating system can fail to keep time correctly. To avoid this problem, stop the conflicting application.  If that is not possible, see %s.|0A	
+msg.hostlinux.rtcopen5	The host high-resolution timer device (/dev/rtc) cannot be opened (%s).  It appears that the device is not configured into your kernel.  Without this device, the guest operating system can fail to keep time correctly. To avoid this problem, reconfigure your kernel with CONFIG_RTC included, or see %s.|0A	
+msg.hostlinux.rtcopen6	The host high-resolution timer device (/dev/rtc) cannot be set up to deliver interrupts (%s).  Certain versions of the Linux kernel do not support this feature. Without the device, the guest operating system can fail to keep time correctly. To avoid this problem, see %s.|0A	
+msg.hostlinux.rtcopen7	The host high-resolution timer device (/dev/rtc) is not available (%s).  Without this device, the guest operating system can fail to keep time correctly. For more information, see %s.|0A	
+msg.mainMem.backing.noSwap	%s recommends %s of system swap space for the set of currently running virtual machines. %s of system swap space is available. For optimum performance increase the amount of system swap space, or configure all virtual machine memory to use reserved host RAM under Preferences.|0A	
+msg.mainMemPosix.createFileLinux2	Could not open paging file for %u MB: |22%s|22.|0A	
+msg.mainMemPosix.createFileLinux3	Could not open paging file, |22%s|22, for %u MB: |22%s|22.|0A	
+msg.mainMemPosix.createFileNoMMap	Failed attempt to use |22%s|22 as the virtual RAM file. The backing filesystem does not support memory mapping. Please move your virtual machine or temporary directory to another filesystem.|0A	
+msg.mainMemPosix.createFileRemote	Failed attempt to use |22%s|22 as the virtual RAM file. The file is on a remote disk. Please move your virtual machine or temporary directory to a local filesystem.|0A	
+msg.mainMemPosix.createFileSize	Failed attempt to use |22%s|22 as the virtual RAM file. The expected file size is %s, but a file size of %s was found. The file may be corrupted.|0A	
+msg.mainMemPosix.noSpaceBasic	%s has paused this virtual machine because the disk on which the virtual machine is stored is almost full. To continue, free an additional %s of disk space.|0A	
+msg.mainMemPosix.noSpaceCritical	The file system upon which '%s' resides is critically low on free space. Allowing this virtual machine to continue may cause it to fail unexpectedly.|0A	
+msg.memPosix.ftruncateFailed	Could not allocate %lu bytes of disk space: %s.|0A	
+msg.memPosix.makeTempFailed	Cannot make temporary file for mapped memory.|0A	
+msg.memPosix.mmapFileFailed	Could not mmap %lu bytes of memory from file offset %ld at %p: %s.|0A	
+msg.migrate.abort	Migration halted.	
+msg.migrate.device.checkpoint.stream.alloc.restoreBuf.failed	Failed to allocate restore buffer for device data stream %u.	
+msg.migrate.disk.preopen.require.handshake	Could not inform platform of resume handshake requirement.	
+msg.migrate.from.inProgress	There is already a migration in progress: '%s' (%d).|0A	
+msg.migrate.from.poweredOn	Migration target must be a powered off virtual machine.|0A	
+msg.migrate.multiwriter.delayed.filter.attach.failed	Delayed filter attach failed on destination.|0A	
+msg.migrate.notsupported.config	Migration is not supported for the current VM configuration.	
+msg.migrate.status.start.event.failed	Failed to start migration due to event callback failure. |0A	
+msg.migrate.to.ehv	Virtual machines using encrypted hardware virtualization (AMD SEV or Intel TDX) cannot be migrated.	
+msg.migrate.to.inProgress	Received request to migrate while already migrating: '%s' (%d)|0A	
+msg.migrate.to.invalidTimeout	Requested start timeout value of %d is outside of allowed range <%d, %d>.|0A	
+msg.migrate.to.poweredOff	Powered off virtual machines cannot be migrated.|0A	
+msg.nvdimm.openObjErr	Failed to initialize %s.	
+msg.nvdimm.sizeErr	%s size in VMX config file different from size in VMDK.	
+msg.parallel.badFile	Cannot open %s: %s|0A	
+msg.parallel.badsysdev	Cannot open file |22%s|22: %s.|0A	
+msg.parallel.cannotclaim23	The parallel port |22%s|22 is used by another program (such as another instance of %s) or driver (such as %s).|0A	
+msg.parallel.cannotexcl	Unable to setup the |22%s|22 device for exclusive use.|0A|0A	
+msg.parallel.cannotrelease	There was a problem disconnecting the parallel port.	
+msg.parallel.device.badFileName	%s: |22%s.fileName|22 parameter not specified.|0A|0A	
+msg.parallel.lperror	%s: An LP style device has been detected. This type of device has been deprecated in %s. It is assumed that |22%s|22 corresponds to |22%s|22 and will be used instead. To turn off this message, modify the device used for the parallel port.|0A	
+msg.parallel.nobase	Cannot find port base address in file |22%s|22.|0A	
+msg.parallel.nobaseaddress	Cannot get base address for port %s.|0A	
+msg.parallel.noparportpc	The directory |22%s|22 does not exist. Make sure the kernel module |22parport_pc|22 has been loaded.|0A	
+msg.parallel.unknownType	%s: Parameter |22%s.fileType|22 has an invalid value |22%s|22.|0A	
+msg.pciSound.DspOpenFailed	Failed to open the sound device %s: %s|0A	
+msg.pciSound.Ioctl1Failed	Failed to reset sound device: %s|0A	
+msg.pciSound.Ioctl2Failed	Failed to configure sound stereo mode: %s|0A	
+msg.pciSound.Ioctl3Failed	Failed to set sound sample size: %s|0A	
+msg.pciSound.Ioctl4Failed	Failed to set sound sample rate: %s|0A	
+msg.pciSound.alsaDLOpenFailed	Failed to load Alsa sound library: %s.|0AAlsa sound will not be used.|0A	
+msg.pciSound.alsaDLSymFailed	Failed to load Alsa sound library (%s): %s.|0AAlsa sound will not be used.|0A	
+msg.pciSound.alsaHWParamsAnyFailed	Failed to set Alsa sound device parameter (snd_pcm_hw_params_any): %s.|0A	
+msg.pciSound.alsaHWParamsFailed	Failed to set Alsa sound device parameter (snd_pcm_hw_params): %s.|0A	
+msg.pciSound.alsaHWParamsSetAccessFailed	Failed to set Alsa sound device parameter (snd_pcm_hw_params_set_access): %s.|0A	
+msg.pciSound.alsaHWParamsSetBufferSizeNearFailed	Failed to set Alsa sound device parameter (snd_pcm_hw_params_set_buffer_size_near): %s.|0A	
+msg.pciSound.alsaHWParamsSetChannelsFailed	Failed to set Alsa sound device parameter (snd_pcm_hw_params_set_channels): %s.|0A	
+msg.pciSound.alsaHWParamsSetFormatFailed	Failed to set Alsa sound device parameter (snd_pcm_hw_params_set_format): %s.|0A	
+msg.pciSound.alsaHWParamsSetRateNearFailed	Failed to set Alsa sound device parameter (snd_pcm_hw_params_set_rate_near): %s.|0A	
+msg.pciSound.alsaLibraryVersionTooOld	To use Alsa sound, the library version should be at least %s.|0AThe installed version on the system is %s.|0AAlsa sound will not be used.|0A	
+msg.pciSound.alsaOpenFailed	Failed to open Alsa sound device |22%s|22: %s.|0AAlsa sound will not be used.|0A	
+msg.pciSound.alsaPrepareFailed	Failed to start Alsa sound device (snd_pcm_prepare): %s.|0A	
+msg.pciSound.alsaSWParamsCurrentFailed	Failed to get Alsa sound device parameter (snd_pcm_sw_params_current): %s.|0A	
+msg.pciSound.alsaSWParamsFailed	Failed to set Alsa sound device parameter (snd_pcm_sw_params_sw_params): %s.|0A	
+msg.pciSound.alsaSWParamsSetStartThresholdFailed	Failed to set Alsa sound device parameter (snd_pcm_sw_params_start_threshold): %s.|0A	
+msg.player.Linux.DeleteVM.confirm	Warning! This action is irreversible!|0AAre you sure you want to delete the virtual machine |22%s|22 permanently?	
+msg.player.confirmHardPowerOff	Player is currently closing. The virtual machine can be powered off if it is not responding. This is equivalent to suddenly unplugging the power cord of a physical computer. Do you want to power it off now?	
+msg.player.library.importError	Error importing OVF: %s.	
+msg.player.linux.FORMAT.UINTSTR	%u%% - %s - %s	
+msg.player.linux.TooManyArgumentsOnly.STR	%s: Too many arguments; only one virtual machine can be specified at a time.|0A	
+msg.player.linux.action.aboutFmt	_About %s	
+msg.player.linux.action.connect	_Connect	
+msg.player.linux.action.connectToHost	_Disconnect (Connect to host)	
+msg.player.linux.action.devices	Removable _Devices	
+msg.player.linux.action.disconnect	_Disconnect	
+msg.player.linux.action.disconnectFromHost	_Connect (Disconnect from host)	
+msg.player.linux.action.featureRequest	Request a Product _Feature	
+msg.player.linux.action.getSupport	Get _Support	
+msg.player.linux.action.help	_Help Contents	
+msg.player.linux.action.help.tooltip	Show Help	
+msg.player.linux.action.helpMenu	_Help	
+msg.player.linux.action.hintsMenu	Hi_nts	
+msg.player.linux.action.installTools	Install VMware _Tools...	
+msg.player.linux.action.installvPrinter	Install _Virtual Printer...	
+msg.player.linux.action.messageLog	Message _Log	
+msg.player.linux.action.messageLog.tooltip	Display the virtual machine message log	
+msg.player.linux.action.nicBridged	_Bridged	
+msg.player.linux.action.nicHostOnly	_Host-only	
+msg.player.linux.action.nicNat	_NAT	
+msg.player.linux.action.nicOther	_Other	
+msg.player.linux.action.onlineCommunity	_Online Community	
+msg.player.linux.action.playerPreferences	Player _Preferences	
+msg.player.linux.action.powerMenu	P_ower	
+msg.player.linux.action.powerOff	Po_wer Off	
+msg.player.linux.action.powerOff.soft	Po_wer Off Guest	
+msg.player.linux.action.powerOffAndQuit.soft	Po_wer Off Guest and Quit	
+msg.player.linux.action.reset	_Reset	
+msg.player.linux.action.reset.soft	_Reset Guest	
+msg.player.linux.action.resetGuest	_Reset Guest	
+msg.player.linux.action.sendCtrlAltDel	_Send Ctrl+Alt+Del	
+msg.player.linux.action.snapshotMenu	_Snapshot	
+msg.player.linux.action.softwareUpdates	Software _Updates	
+msg.player.linux.action.suspend	_Suspend	
+msg.player.linux.action.suspend.soft	_Suspend Guest	
+msg.player.linux.action.suspendAndQuit.soft	_Suspend Guest and Quit	
+msg.player.linux.action.vmDelete	_Delete VM from Disk	
+msg.player.linux.action.vmRemove	_Remove Virtual Machine from Library	
+msg.player.linux.action.vmRemove.popup	_Remove VM from the Library	
+msg.player.linux.action.vmrcPreferences	Remote Console _Preferences	
+msg.player.linux.actions.helpEnableAllHints	_Enable All Hints	
+msg.player.linux.actions.helpShowEnabledHints	_Show Enabled Hints	
+msg.player.linux.browseForVM	_Browse for Virtual Machine	
+msg.player.linux.close.accel	_Close	
+msg.player.linux.closeBehavior	Close Behavior	
+msg.player.linux.closeTheWindow	Close the window	
+msg.player.linux.confirmBeforeClosing	Confirm _before closing a virtual machine	
+msg.player.linux.createNewVM.accessible	New	
+msg.player.linux.createNewVM.description	Create a new virtual machine, which will then be added to the top of your library.	
+msg.player.linux.createNewVM.menu_label	Create a _New Virtual Machine	
+msg.player.linux.createNewVM.toolbar_label	_Create a New VM	
+msg.player.linux.createNewVM.welcome_label	Create a _New Virtual Machine	
+msg.player.linux.cycleMultiMon	Cycle _Multiple Monitors	
+msg.player.linux.cycleMultiMon.tooltip	Cycle multiple monitors	
+msg.player.linux.datacenterArg	datacenter	
+msg.player.linux.datacenterDesc	Datacenter containing the VM to open	
+msg.player.linux.deleteFromListOrDisk	Do you want to remove the virtual machine |22%s|22 from the library or delete it from disk?|0A|0AWarning! Deleting a virtual machine from disk is irreversible.	
+msg.player.linux.disconnectQuit	Disconnect and _Quit	
+msg.player.linux.display	Display Behaviors	
+msg.player.linux.display.lblResize	VM Window Resize:	
+msg.player.linux.display.options.resize	Resize the virtual machine and the window	
+msg.player.linux.display.options.stretch	Stretch the virtual machine in the window	
+msg.player.linux.dlgFirstTime.player.title	Welcome to VMware Player	
+msg.player.linux.dlgFirstTime.vmrc.title	Welcome to VMware Remote Console	
+msg.player.linux.downloadAppliance.accessible	Download	
+msg.player.linux.downloadAppliance.descriptionFmt	Download a Virtual Appliance from the marketplace. You can then open it in %s.	
+msg.player.linux.downloadAppliance.welcome_label	_Download a Virtual Appliance	
+msg.player.linux.enterFullscreen	Enter _Full Screen	
+msg.player.linux.enterFullscreen.tooltip	Enter Full Screen mode	
+msg.player.linux.errorWhileChanging	Error while changing power state: %s	
+msg.player.linux.exitFullscreen	Exit _Full Screen	
+msg.player.linux.exitFullscreen.tooltip	Exit Full Screen mode	
+msg.player.linux.fileMenu	_File	
+msg.player.linux.fullscreenRequiresVM	%s: Fullscreen mode requires a virtual machine to be specified.|0A	
+msg.player.linux.helpWelcome.description	View online help.	
+msg.player.linux.helpWelcome.welcome_label	H_elp	
+msg.player.linux.illegalVMPathInVMRC	%s: Does not support local VMs.|0A	
+msg.player.linux.insertSmartCard	Insert _Smart Card	
+msg.player.linux.insertSmartCard.tooltip	Emulate a Smart Card insertion event	
+msg.player.linux.invalidVmrcUrlFmt	%s: Invalid VMRC URL: %s|0A	
+msg.player.linux.learnMore	Learn More	
+msg.player.linux.leaveTheVirtualMachine.accel	_Leave the virtual machine running	
+msg.player.linux.library.home	Home	
+msg.player.linux.libraryDetails.lastUsed	Version:	
+msg.player.linux.libraryDetails.os	OS:	
+msg.player.linux.libraryDetails.ram	RAM:	
+msg.player.linux.libraryDetails.state	State:	
+msg.player.linux.minimize.accel	_Iconify	
+msg.player.linux.minimizeTheWindow	Iconify the window	
+msg.player.linux.missingVM.body	The virtual machine cannot be found at %s	
+msg.player.linux.missingVM.header	Virtual Machine Not Found	
+msg.player.linux.noHostFmt	%s: No host specified in URL: %s|0A	
+msg.player.linux.noHostOrVMRCURL	%s: requires either a host or a VMRC URI as arguments.|0A	
+msg.player.linux.noMKSPathFmt	%s: No MKS path was specified in this URL: %s|0A	
+msg.player.linux.noSignal.poweredOff	This virtual machine is powered off or suspended	
+msg.player.linux.noSignal.reconnectLabel	Waiting for connection...	
+msg.player.linux.noThumbprintFmt	%s: No SSL thumbprint was specified in this URL: %s|0A	
+msg.player.linux.noVMIDFmt	%s: No virtual machine ID was specified in this URL: %s|0A	
+msg.player.linux.openAnExistingVM.description	Open an existing virtual machine, which will then be added to the top of your library.	
+msg.player.linux.openAnExistingVM.toolbar_label	_Open a VM	
+msg.player.linux.openAnExistingVM.welcome_label	_Open a Virtual Machine	
+msg.player.linux.openVirtualMachine	Open Virtual Machine	
+msg.player.linux.optFullscreen	Start in fullscreen mode	
+msg.player.linux.optVersion	Display the program version	
+msg.player.linux.optionVirtualMachine	<Virtual machine config file>	
+msg.player.linux.percent.UINT	%u%% - %s	
+msg.player.linux.playerPreferences	Player Preferences	
+msg.player.linux.powerOffQuit	Power Off and _Quit	
+msg.player.linux.powerOffTheVirtual.accel	_Power off the virtual machine	
+msg.player.linux.powerOn	_Power On	
+msg.player.linux.powerOn.soft	_Power On Guest	
+msg.player.linux.powerState.off	Powered Off	
+msg.player.linux.powerState.on	Powered On	
+msg.player.linux.powerState.suspended	Suspended	
+msg.player.linux.powerState.unknown	Unknown	
+msg.player.linux.quit	_Quit	
+msg.player.linux.recentvmlist	Recently Used Virtual Machines	
+msg.player.linux.releaseEsc	Esc	
+msg.player.linux.remDevice.connect	_Connect	
+msg.player.linux.remDevice.disconnect	_Disconnect	
+msg.player.linux.remDevice.formatDisconnect	_Disconnect %s	
+msg.player.linux.remDevice.formatDisconnectAutoDetect	_Disconnect %s (Auto detect)	
+msg.player.linux.remDevice.nic.server.connected	(Connected to %s network on Server)	
+msg.player.linux.remDevice.nic.server.disconnected	(Disconnected)	
+msg.player.linux.remoteHostArg	host:port	
+msg.player.linux.remoteHostDesc	Remote host containing VMs you wish to access	
+msg.player.linux.remoteMKSHDAccel	Graphics	
+msg.player.linux.remoteMKSHDAccel.component.accel	Hardware acceleration	
+msg.player.linux.remotePasswordArg	password	
+msg.player.linux.remotePasswordDesc	Password used to authenticate to the remote host	
+msg.player.linux.remoteUserArg	username	
+msg.player.linux.remoteUserDesc	Username used to authenticate to the remote host	
+msg.player.linux.remoteVMConnProxy	Connection Proxy for Remote Virtual Machine	
+msg.player.linux.remoteVMConnProxy.component.accel	Enable connection proxy for remote virtual machine	
+msg.player.linux.remoteVMConnProxy.component.description	When using %s to open remote virtual machine, use the configured proxy setting for the connection.	
+msg.player.linux.remoteVMConnProxy.component.settings	Connection Proxy Settings	
+msg.player.linux.remoteVMDlg.title	Open a Virtual Machine	
+msg.player.linux.remoteVMMoid	A managed object id indicating the VM to connect to	
+msg.player.linux.remoteVMMoidArg	moid	
+msg.player.linux.removeSmartCard	Remove _Smart Card	
+msg.player.linux.removeSmartCard.tooltip	Emulate a Smart Card removal event	
+msg.player.linux.restore	_Restore	
+msg.player.linux.restore.tooltip	Restore the window	
+msg.player.linux.serverCnxDlg.title	Connect to a server	
+msg.player.linux.serverCnxDlg.vnc.title	Connect to VNC server - %s	
+msg.player.linux.settings	_Edit virtual machine settings	
+msg.player.linux.settings.popup	Virtual Machine _Settings	
+msg.player.linux.showInStatusBar	_Show in Status Bar	
+msg.player.linux.showInStatusBar.tooltip	Show this device icon in your status bar	
+msg.player.linux.softwareUpdates	Software Updates	
+msg.player.linux.stickyHideControls	Hide toolbar	
+msg.player.linux.stickyShowControls	Always show toolbar	
+msg.player.linux.stickyShowHideControls	Show/hide toolbar	
+msg.player.linux.suspendQuit	Suspend and _Quit	
+msg.player.linux.suspendTheVirtual.accel	_Suspend the virtual machine	
+msg.player.linux.theVirtualMachineIsPeriod	The virtual machine is busy.	
+msg.player.linux.thumbprintMaxLength	%s: The ssl thumbprint parameter exceeds the maximum length.|0A	
+msg.player.linux.title.secondary	(Secondary) %s	
+msg.player.linux.title.server	%s - %s - %s	
+msg.player.linux.title.vm	%s - %s	
+msg.player.linux.toGrabInputPressCtrlg	To grab input, press Ctrl+G	
+msg.player.linux.toReleaseInputPress	To release input, press %s	
+msg.player.linux.tryhelpForMoreInformation.STR	Try '%s --help' for more information.|0A	
+msg.player.linux.updates.DownloadAll.accel	Download _All Components Now	
+msg.player.linux.upgradeToWS.accessible	Upgrade	
+msg.player.linux.upgradeToWS.description	Get advanced features such as snapshots, virtual network management, and more.	
+msg.player.linux.upgradeToWS.welcome_label	Upgrade to VMware _Workstation Pro	
+msg.player.linux.userExperience	Customer Experience Improvement Program	
+msg.player.linux.userExperience.sendData.accel	J_oin the VMware Customer Experience Improvement Program	
+msg.player.linux.virtualMachineConfigurationColon	VM location:	
+msg.player.linux.virtualMachineLogColon	VM log file:	
+msg.player.linux.vm.action.sendCtrlAltDel	Send _Ctrl+Alt+Del	
+msg.player.linux.vmMenu	_Virtual Machine	
+msg.player.linux.vmrcPreferences	Remote Console Preferences	
+msg.player.linux.vmrcURLHelp	Where <Virtual machine config file> has the syntax:|0A    vmrc://[<user>|(<ticket-type>:<ticket>)@]<host>[:<port>]/?moid=<VM-id>|0A    [&httpproxy=<proxy server>[:<proxy port>][&proxyuser=<proxy username>]|0A    [&proxypasswd=<proxy auth password>]]|0Aor has the syntax:|0A    vmrc://settings|0A|0A    example: vmrc://clone:ticket@vsphere-server/?moid=42|0A    example: vmrc://username@vsphere-server/?moid=79|0A    example: vmrc://<host>[:port]/?moid=1&httpproxy=<server>&proxyuser=<name>|0A    exmaple: vmrc://settings|0A|0AHints:|0A    The '&' character in <proxy username> or <proxy auth password>|0A    should be encoded as '%26'.|0A|0AThe following arguments may be used for MKS connections:|0A    &websocket=<WebSocket URL>|0A    &mksticket=<ticket>|0A    &thumbprint=<SSL thumbprint>|0A    &path=<VM path>|0A|0A    example: vmrc://vRAserver/?thumbprint=aa:bb:cc|0A             &websocket=wss://host:443/ticket/123|0A	
+msg.player.linux.vncMenu	V_NC Connection	
+msg.player.linux.webSocketMaxLength	%s: The websocket parameter exceeds the maximum length.|0A	
+msg.player.linux.welcome	Virtual Machine Library	
+msg.player.linux.welcome.top.headerFmt	Welcome to %s	
+msg.player.open.vmIsEncrypted	This virtual machine is encrypted. In order to open it, provide the encryption password.	
+msg.player.openVMCorruptError	Unable to open %s as a Virtual Machine:|0A|0A%s	
+msg.player.openVMError	Error opening virtual machine %s: %s	
+msg.player.player.closeVM.confirmPowerOff	Are you sure that you want to power off the virtual machine?|0A|0APlease make sure that the virtual machine is in a safe state for shutdown; abrupt power off can damage data. When possible, shut down your virtual machine from its operating system.	
+msg.player.player.closeVM.confirmReset	Are you sure you want to reset the virtual machine?|0A|0APlease make sure the virtual machine is in a safe state for shutdown; abrupt power off can damage data. When possible, shut down your virtual machine from its operating system.	
+msg.player.player.closeVM.confirmRestart	Are you sure you want to restart the virtual machine?|0A|0APlease make sure the virtual machine is in a safe state for shutdown; abrupt power off can damage data.	
+msg.player.player.closeVM.confirmSuspend	Are you sure that you want to suspend the virtual machine?|0A|0ASuspend will preserve your environment and data for later use.	
+msg.player.remote.disconnectRemoteVM	Disconnection successful.	
+msg.player.remote.interrupted	The connection to the server has been lost.	
+msg.player.remote.nullDisconnect	Disconnection failure: Cannot disconnect because there is no active connection.	
+msg.player.remote.unexpectedVMDisc	Disconnected from remote VM.	
+msg.player.remoteVMDlg.server	Server:	
+msg.player.serverCnxDlg.connecting	Connecting...	
+msg.player.serverCnxDlg.hostname	Host Name:	
+msg.player.serverCnxDlg.password	Password:	
+msg.player.serverCnxDlg.username	User:	
+msg.player.vm.linux.action.powerMenu	_Power	
+msg.player.window.canMultiMon.tooltip	Cycle multiple monitors	
+msg.player.window.cantMultiMon.tooltip	Cannot use multiple monitors; click for more info	
+msg.scsi.passthru.badPerms	Virtual device %s: Unable to open the host device |22%s|22: Permission denied. By default, most Linux distributions restrict access to device |22%s|22 to root. In order to use Generic SCSI, you need read/write access to device |22%s|22. See your system administrator for help setting the permissions properly.|0A	
+msg.scsi.passthru.badversion	Virtual device %s: Incompatible Host SCSI Generic driver detected (version %d.%d.%d). To connect a Generic SCSI virtual device, the host kernel must be Version 2.4.0 or higher.|0A	
+msg.scsi.passthru.busyAlias	Virtual device %s: The /dev/%s entry corresponding to the host device |22%s|22 is busy. Make sure that no other application is attempting to use the /dev/%s entry that corresponds to the host device |22%s|22.|0A	
+msg.scsi.passthru.busyFile	Virtual device %s: The host device |22%s|22 is busy. Make sure that it is not currently in use by another virtual machine or some other program.|0A	
+msg.scsi.passthru.cantlocktape	Virtual device %s: The preventive measure failed. %s is unable to prevent the host from accessing the /dev/st host device corresponding to the host device |22%s|22. Data corruption can occur if the host and the guest OS concurrently access this device. Make sure that the host does not use this tape device while the guest OS is running.|0A	
+msg.scsi.passthru.inquiryfailed	Virtual device %s: Unable to determine the SCSI device type of the host device |22%s|22. Make sure that the device is properly connected, powered on, and configured correctly in the host.|0A	
+msg.scsi.passthru.noDevice	Virtual device %s: Unable to open host device |22%s|22. Please make sure your physical device is properly connected, powered on, configured correctly in the host and that the Linux SCSI Generic driver (the sg.o module) is loaded.|0A	
+msg.scsi.passthru.noversion	Virtual device %s: Either host device |22%s|22 is not a Generic SCSI device or the version of the Linux SCSI Generic driver on the host is incompatible. Please make sure that virtual device %s is configured to use a Linux SCSI Generic device (/dev/sg*), and that you are running a Linux kernel version 2.2.14 or later that includes version 2.1.36 or later of the Linux SCSI Generic driver.|0A	
+msg.scsi.passthru.openFailed.linux	Virtual device %s: Unable to open host device |22%s|22: %s. Make sure that the virtual device is configured to use a Linux SCSI Generic device (/dev/sg*) and that the physical device is functioning normally on the host.|0A	
+msg.scsi.passthru.rofs	Virtual device %s: %s. The virtual device might not be configured to use the Linux Generic SCSI driver (typically by using a /dev/sg* host device). See the product documentation for more information.|0A	
+msg.serial.device.getAttr	%s: Unable to retrieve the settings of the |22%s|22 serial port: %s.|0A|0A	
+msg.serial.device.notUart	%s: The |22%s|22 file is not a serial port: %s.|0A|0A	
+msg.serial.device.open	%s: Unable to open the |22%s|22 serial port: %s.|0A|0A	
+msg.serial.device.readError	%s: Unable to read from the serial port |22%s|22: %s.|0A	
+msg.serial.device.setAttr	%s: Unable to change the settings of the |22%s|22 serial port: %s.|0A|0A	
+msg.serial.device.setSpeed	%s: Unable to set the baud rate of the |22%s|22 serial port: %s.|0A|0A	
+msg.serial.device.write	%s: Unable to write to the serial port |22%s|22: %s.|0A	
+msg.serial.pipe.Posix.acceptClose	%s: Unable to close the server socket: %s.|0A|0A	
+msg.serial.pipe.posix.accept	%s: Unable to accept incoming connections on the server socket: %s.|0A|0A	
+msg.serial.pipe.posix.address	%s: The name of the |22%s|22 file is too long|0A|0A	
+msg.serial.pipe.posix.bind.bind	%s: Unable to bind the server socket: %s.|0A|0A	
+msg.serial.pipe.posix.bind.open.pipeExists	A virtual serial port (%s) is trying to connect to pipe |22%s|22, which already exists.  Another virtual machine may be running as a server for this pipe.  What do you want to do?	
+msg.serial.pipe.posix.bind.permdenied	Virtual device %s: Cannot unlink |22%s|22.|0A	
+msg.serial.pipe.posix.close	%s: Unable to close the socket: %s.|0A|0A	
+msg.serial.pipe.posix.connect.block	%s: Filename |22%s|22 is already used by another client, so you cannot run this client at the same time.|0A|0A	
+msg.serial.pipe.posix.connect.connect	%s: Unable to connect the socket: %s.|0A|0A	
+msg.serial.pipe.posix.connect.refused	Virtual device %s: The file |22%s|22 exists, but no server is listening to it. There are three possible causes for this:|0A. The server is running but not ready yet, and you can retry later.|0A. The server is busy communicating with another client, so you cannot run this client at the same time.|0A. A previous server exited abruptly, and you can remove the file and try again.|0A	
+msg.serial.pipe.posix.construct	%s: There is not enough memory to create the |22%s|22 socket.|0A|0A	
+msg.serial.pipe.posix.getfl	%s: Unable to retrieve the socket status flags: %s.|0A|0A	
+msg.serial.pipe.posix.listen	%s: Unable to listen to the server socket: %s.|0A|0A	
+msg.serial.pipe.posix.read	%s: Unable to read from the |22%s|22 socket: %s.|0A|0A	
+msg.serial.pipe.posix.setfl	%s: Unable to set the socket status flags: %s.|0A|0A	
+msg.serial.pipe.posix.socket	%s: Unable to create the socket: %s.|0A|0A	
+msg.serial.pipe.posix.unlink	%s: Unable to remove the |22%s|22 file: %s.|0A|0A	
+msg.serial.pipe.posix.write	%s: Unable to write to the |22%s|22 socket: %s.|0A|0A	
+msg.sev.sevfd	The virtual machine cannot be powered on because the SEV device could not be opened. Check the kernel logs for more details.	
+msg.sidecar.openFailed	Failed to open all sidecars for disk '%s', %s	
+msg.sigVMX.noMem	Cannot allocate memory for signal handlers.|0A	
+msg.sound.dmabuf	Opening the DSP device has failed with an out-of-memory error. Your host is out of DMA memory. Passing the option %s to the sound module will help minimize this behavior. To pass the option to the sound module, add the line|0A   %s|0Ato file |22%s|22 (or |22%s|22) on the host.|0A	
+msg.sound.dspopen	%s: %s.|0A	
+msg.sound.openMixerFailed	Unable to open %s: %s.|0ANo mixer or volume control capabilities will be available.|0A	
+msg.usbArb.connectOK		
+msg.vhv.ulm.vmcs.shadow	This host does not support VMCS shadowing.  Using hypervisor applications on this host will result in severely degraded performance.|0A	
+msg.vigor.migrationSuccess	The migration succeeded. Defer completion until VMX shutdown and skip any VMX reload.	
+msg.vmciLinux.badVersion	Version mismatch with vmci driver: expecting %d.%d, got %d.%d.|0A	
+msg.vmciLinux.dupEntry	Given VMCI context id %u is in use by another VM.|0APlease choose another context id or remove the |22vmci0.id|22 line from your config file to get a dynamically generated context id.|0A	
+msg.vmciLinux.noVersion	Could not get vmci driver version: %s.|0A	
+msg.vmciLinux.openAccessDenied	Failed to open device |22%s|22: %s|0APlease make sure that the kernel module 'vmci' is loaded.|0A	
+msg.vmmonPosix.TooManyVMs	Too many virtual machines are running.|0AThe maximum number of running virtual machines is %u.|0A	
+msg.vmmonPosix.badDriver	You have an incorrect version of the '%s' kernel module.|0ATry reinstalling %s.|0A	
+msg.vmmonPosix.badVersion	Version mismatch with vmmon module: expecting %d.%d, got %d.%d.|0A	
+msg.vmmonPosix.initFailed	Failed to initialize monitor device.|0A	
+msg.vmmonPosix.noVersion	Could not get vmmon module version: %s.|0A	
+msg.vmmonPosix.openFailed	Could not open %s: %s.|0APlease make sure that the kernel module `vmmon' is loaded.|0A	
+msg.vmmonPosix.setCloseOnExecFailed	Could not set close-on-exec flag for device file: %s.|0A	
+msg.vmplayer.shuttingdown	Player is shutting down.	
+msg.vmui.collectSupportData.progressMessage		
+msg.vnet.promiscNotAllowed	The virtual machine's operating system has attempted to enable promiscuous mode on adapter '%s'. This is not allowed for security reasons.|0APlease go to the Web page |22%s|22 for help enabling promiscuous mode in the virtual machine.|0A	
+msg.vprobe.loadString.failed	Cannot load the VProbe string.	
+msg.vprobe.reset.failed	Failed to reset the VProbe device.	
+msg.vprobe.vcpu.allocation.failure	VProbes: Unable to allocate memory during virtual machine power on.%s|0A	
